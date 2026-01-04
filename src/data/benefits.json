@@ -1,0 +1,56 @@
+{
+  "cardType": "Visa Platinum",
+  "cardCategory": "Premium",
+  "issuer": "Premium Bank",
+  "benefits": [
+    {
+      "id": 1,
+      "title": "Airport Lounge Access",
+      "category": "Travel",
+      "description": "Enjoy complimentary access to over 1,200 airport lounges worldwide",
+      "icon": "plane",
+      "bestFor": "Frequent travelers"
+    },
+    {
+      "id": 2,
+      "title": "Dining Discounts",
+      "category": "Lifestyle",
+      "description": "Get up to 20% off at select restaurants and cafes",
+      "icon": "utensils",
+      "bestFor": "Food enthusiasts"
+    },
+    {
+      "id": 3,
+      "title": "Travel Insurance",
+      "category": "Travel",
+      "description": "Comprehensive travel insurance coverage up to $500,000",
+      "icon": "shield",
+      "bestFor": "International travelers"
+    },
+    {
+      "id": 4,
+      "title": "Cashback Rewards",
+      "category": "Lifestyle",
+      "description": "Earn 2% cashback on all purchases, 5% on dining",
+      "icon": "gift",
+      "bestFor": "Smart shoppers"
+    },
+    {
+      "id": 5,
+      "title": "Concierge Service",
+      "category": "Lifestyle",
+      "description": "24/7 personal concierge for travel, dining, and event bookings",
+      "icon": "star",
+      "bestFor": "Premium lifestyle"
+    },
+    {
+      "id": 6,
+      "title": "Fuel Surcharge Waiver",
+      "category": "Lifestyle",
+      "description": "No fuel surcharge on railway ticket bookings",
+      "icon": "train",
+      "bestFor": "Regular commuters"
+    }
+  ]
+}
+
